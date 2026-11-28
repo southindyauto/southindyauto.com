@@ -365,3 +365,4 @@ address { font-style: normal; font-size: 1.3rem; font-weight: 600; line-height: 
   .btn-small { font-size: 0.85rem; padding: 0.45em 0.7em; }
   .cta .btn { width: 100%; text-align: center; }
 }
+.page .updated { color: var(--muted); margin-top: -1rem; }
