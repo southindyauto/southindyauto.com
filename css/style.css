@@ -77,7 +77,7 @@ figure { margin: 0; }
   font-weight: 700;
   margin-right: auto;
 }
-.brand img { border-radius: 6px; background: #fff; }
+.brand img { filter: drop-shadow(0 1px 2px rgba(0,0,0,0.4)); }
 .brand span { color: var(--yellow); }
 .nav { display: flex; gap: 22px; }
 .nav a {
@@ -320,7 +320,7 @@ address { font-style: normal; font-size: 1.3rem; font-weight: 600; line-height: 
   gap: 20px;
   flex-wrap: wrap;
 }
-.footer-inner img { border-radius: 10px; background: #fff; }
+.footer-inner img { width: 78px; height: auto; }
 .footer p { margin: 0; }
 .footer strong { color: #fff; }
 .footer a { color: var(--yellow); }
@@ -360,7 +360,7 @@ address { font-style: normal; font-size: 1.3rem; font-weight: 600; line-height: 
 @media (max-width: 480px) {
   .brand { font-size: 1.1rem; gap: 8px; white-space: nowrap; }
   .brand span { display: none; }
-  .brand img { width: 32px; height: 32px; }
+  .brand img { width: 30px; height: auto; }
   .topbar-inner { gap: 10px; }
   .btn-small { font-size: 0.85rem; padding: 0.45em 0.7em; }
   .cta .btn { width: 100%; text-align: center; }
