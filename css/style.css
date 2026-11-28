@@ -198,3 +198,30 @@ address { font-style: normal; font-size: 1.3rem; font-weight: 600; line-height: 
   .brand { font-size: 1.05rem; }
   .cta .btn { width: 100%; text-align: center; }
 }
+
+/* Rating badge */
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1.25rem;
+  color: #e8e8ea;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.rating:hover span:last-child { text-decoration: underline; }
+.stars { color: var(--yellow); font-size: 1.2rem; letter-spacing: 2px; }
+
+/* Hours table */
+.hours { border-collapse: collapse; margin: 1rem 0 0; width: 100%; max-width: 360px; }
+.hours caption {
+  text-align: left;
+  font-family: "Oswald", "Arial Narrow", Impact, sans-serif;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  color: var(--red-dark);
+  margin-bottom: 0.25rem;
+}
+.hours th, .hours td { padding: 6px 0; border-bottom: 1px solid #e3dfd7; text-align: left; }
+.hours th { font-weight: 400; color: var(--muted); }
+.hours td { text-align: right; font-weight: 600; }
