@@ -14,8 +14,9 @@
   <meta property="og:title" content="South Indy Auto Repair">
   <meta property="og:description" content="Honest, affordable auto repair in Indianapolis. Foreign and domestic. Rated 4.8 on Google. Call 317-418-0709.">
   <meta property="og:url" content="https://southindyauto.com/">
-  <meta property="og:image" content="https://southindyauto.com/img/sia_logo.jpg">
+  <meta property="og:image" content="https://southindyauto.com/img/site/shop-banner-1200.jpg">
 
+  <link rel="preload" as="image" type="image/webp" href="img/site/shop-banner-2400.webp" imagesrcset="img/site/shop-banner-1200.webp 1200w, img/site/shop-banner-2400.webp 2400w" imagesizes="100vw">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -27,7 +28,12 @@
     "@type": "AutoRepair",
     "name": "South Indy Auto Repair",
     "url": "https://southindyauto.com/",
-    "image": "https://southindyauto.com/img/sia_logo.jpg",
+    "logo": "https://southindyauto.com/img/sia_logo.jpg",
+    "image": [
+      "https://southindyauto.com/img/site/shop-banner-2400.jpg",
+      "https://southindyauto.com/img/site/shop-entry.jpg",
+      "https://southindyauto.com/img/site/shop-inside.jpg"
+    ],
     "telephone": "+1-317-418-0709",
     "priceRange": "$$",
     "address": {
@@ -51,57 +57,120 @@
 
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="#top">South Indy <span>Auto Repair</span></a>
+      <a class="brand" href="#top">
+        <img src="img/sia_logo.jpg" width="40" height="40" alt="">
+        South Indy <span>Auto Repair</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#shop">The Shop</a>
+        <a href="#visit">Hours &amp; Directions</a>
+      </nav>
       <a class="btn btn-small" href="tel:+13174180709">Call 317-418-0709</a>
     </div>
   </header>
 
   <main id="top">
 
+    <!-- Hero: the shop itself -->
     <section class="hero">
-      <div class="wrap hero-inner">
-        <div class="hero-text">
-          <p class="eyebrow">Indianapolis, Indiana</p>
-          <h1>Honest, affordable auto repair on the south side.</h1>
-          <p class="lead">Full-service preventive maintenance and repair for all vehicles: import, domestic, or euro. Bring it in with complete confidence it will be fixed correctly.</p>
-          <div class="cta">
-            <a class="btn" href="tel:+13174180709">Call 317-418-0709</a>
-            <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
-          </div>
-          <a class="rating" href="https://maps.google.com/?cid=11328310935035260930" target="_blank" rel="noopener">
-            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <span><strong>4.8</strong> from 59 Google reviews</span>
-          </a>
+      <picture class="hero-bg">
+        <source type="image/webp" srcset="img/site/shop-banner-1200.webp 1200w, img/site/shop-banner-2400.webp 2400w" sizes="100vw">
+        <img src="img/site/shop-banner-2400.jpg" srcset="img/site/shop-banner-1200.jpg 1200w, img/site/shop-banner-2400.jpg 2400w" sizes="100vw" width="2400" height="1018" alt="The red South Indy Auto Repair shop building on Lake Road, surrounded by open grass">
+      </picture>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow">South side &middot; Indianapolis, Indiana</p>
+        <h1>Honest, affordable auto repair.</h1>
+        <p class="lead">Full-service maintenance and repair for every vehicle: import, domestic, or euro. Bring it in with complete confidence it will be fixed correctly.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+13174180709">Call 317-418-0709</a>
+          <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
         </div>
-        <div class="hero-logo">
-          <img src="img/sia_logo.jpg" width="712" height="711" alt="South Indy Auto Repair logo: complete foreign and domestic repair">
-        </div>
+        <a class="rating" href="https://maps.google.com/?cid=11328310935035260930" target="_blank" rel="noopener">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span><strong>4.8</strong> from 59 Google reviews</span>
+        </a>
       </div>
     </section>
 
     <div class="checker" aria-hidden="true"></div>
 
-    <section class="features">
-      <div class="wrap grid">
-        <article class="card">
-          <h2>All makes &amp; models</h2>
-          <p>Imports, domestics and European vehicles. If it rolls, we work on it.</p>
-        </article>
-        <article class="card">
-          <h2>Maintenance &amp; repair</h2>
-          <p>From oil changes and brakes to diagnostics and major repairs.</p>
-        </article>
-        <article class="card">
-          <h2>Honest &amp; local</h2>
-          <p>A south-side Indianapolis shop rated 4.8 stars by 59 customers on Google.</p>
-        </article>
+    <!-- Quick facts bar -->
+    <section class="facts" aria-label="Quick info">
+      <div class="wrap facts-inner">
+        <a class="fact" href="tel:+13174180709">
+          <span class="fact-label">Call</span>
+          <span class="fact-value">317-418-0709</span>
+        </a>
+        <a class="fact" href="#visit">
+          <span class="fact-label">Open</span>
+          <span class="fact-value">Mon&ndash;Thu 9&ndash;6 &middot; Fri 9&ndash;4</span>
+        </a>
+        <a class="fact" href="https://www.google.com/maps/dir/?api=1&amp;destination=South+Indy+Auto+Repair%2C+8301+Lake+Rd%2C+Indianapolis%2C+IN+46217" target="_blank" rel="noopener">
+          <span class="fact-label">Find us</span>
+          <span class="fact-value">8301 Lake Rd, Indianapolis</span>
+        </a>
       </div>
     </section>
 
+    <!-- About -->
+    <section class="about" id="shop">
+      <div class="wrap about-inner">
+        <figure class="about-photo">
+          <picture>
+            <source type="image/webp" srcset="img/site/shop-entry.webp">
+            <img src="img/site/shop-entry.jpg" width="1400" height="1045" loading="lazy" alt="Covered front entry of the shop with a bench made from a vintage Chevrolet tailgate">
+          </picture>
+        </figure>
+        <div class="about-text">
+          <p class="eyebrow eyebrow-dark">Welcome to the shop</p>
+          <h2>A real neighborhood mechanic.</h2>
+          <p>South Indy Auto Repair is a full-service preventive maintenance and auto repair center. We service and repair all vehicles, foreign and domestic, and we tell you straight what your car needs and what it doesn't.</p>
+          <ul class="checks">
+            <li>All makes &amp; models: import, domestic, and euro</li>
+            <li>Preventive maintenance to major repairs</li>
+            <li>Fair prices and honest answers</li>
+          </ul>
+          <a class="btn" href="tel:+13174180709">Call to schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" aria-label="Inside the shop">
+      <div class="wrap">
+        <div class="gallery-grid">
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="img/site/shop-inside.webp">
+              <img src="img/site/shop-inside.jpg" width="896" height="1200" loading="lazy" alt="Open bay door showing the shop floor with two vehicle lifts and tool chests">
+            </picture>
+            <figcaption>Room to work</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="img/site/car-on-lift.webp">
+              <img src="img/site/car-on-lift.jpg" width="896" height="1200" loading="lazy" alt="Blue Honda Civic raised on a two-post lift inside the shop">
+            </picture>
+            <figcaption>Up on the lift</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="img/site/under-hood.webp">
+              <img src="img/site/under-hood.jpg" width="896" height="1200" loading="lazy" alt="Engine bay of a car with the hood open">
+            </picture>
+            <figcaption>Under the hood</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
     <section class="visit" id="visit">
       <div class="wrap visit-inner">
         <div class="visit-info">
-          <h2>Visit the shop</h2>
+          <p class="eyebrow eyebrow-dark">Stop by</p>
+          <h2>Hours &amp; directions</h2>
           <address>
             8301 Lake Road<br>
             Indianapolis, IN 46217
@@ -114,7 +183,7 @@
           </table>
           <div class="cta">
             <a class="btn" href="tel:+13174180709">Call 317-418-0709</a>
-            <a class="btn btn-ghost-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=South+Indy+Auto+Repair%2C+8301+Lake+Rd%2C+Indianapolis%2C+IN+46217" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn btn-ghost-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=South+Indy+Auto+Repair%2C+8301+Lake+Rd%2C+Indianapolis%2C+IN+46217" target="_blank" rel="noopener">Get directions</a>
           </div>
         </div>
         <div class="map">
@@ -126,8 +195,13 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap">
-      &copy; 2017&ndash;<span id="year">2026</span> South Indy Auto Repair &middot; <a href="privacy.html">Privacy Policy</a>
+    <div class="wrap footer-inner">
+      <img src="img/sia_logo.jpg" width="72" height="72" alt="South Indy Auto Repair logo" loading="lazy">
+      <p>
+        <strong>South Indy Auto Repair</strong><br>
+        8301 Lake Road, Indianapolis, IN 46217 &middot; <a href="tel:+13174180709">317-418-0709</a>
+      </p>
+      <p class="fine">&copy; 2017&ndash;<span id="year">2026</span> South Indy Auto Repair &middot; <a href="privacy.html">Privacy Policy</a></p>
     </div>
   </footer>
 
